@@ -1,3 +1,11 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Приёмщик «контура производства» v1; контур не используется.
+>
+> **Куда смотреть теперь:**
+> - [poh-hermes-bridge](https://github.com/po-helper-org/poh-hermes-bridge) ADR 0014 — исполнитель сам доводит и проверяет выкладку
+> - [poh-pr-agents](https://github.com/po-helper-org/poh-pr-agents) — агенты PR
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # poh-howtodemo-agent
 
 **HowToDemo-Agent — приёмщик контура производства.**
